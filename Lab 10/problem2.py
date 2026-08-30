@@ -1,7 +1,13 @@
-import numpy as np;
+import numpy as np
 
-arr = np.array([1,2,3,4,5,6,7,8,9])
+arr = np.array([2, 5, 7, 5, 9, 5, 3, 5])
 
-index = np.where(arr==4)
+item = 5
+n = 3
 
-print("Value position: ", index)
+indices = np.where(arr == item)[0]
+
+if len(indices) >= n:
+    print("Index of", n, "th repetition:", indices[n-1])
+else:
+    print("The item does not repeat", n, "times.")

@@ -1,8 +1,9 @@
-import numpy as np;
+import numpy as np
 
-arr1 = np.array([10,20,30,40,50,60])
-arr2 = np.array([10,20,35,40,55,60])
+x = np.array([10, 20, 30])
+y = np.array([1, 2, 3])
 
-position = np.where(arr1==arr2)
-
-print("Match positions: ", position)
+print("Addition:", np.add(x, y))
+print("Subtraction:", np.subtract(x, y))
+print("Multiplication:", np.multiply(x, y))
+print("Division:", np.divide(x, y))

@@ -1,8 +1,8 @@
-import numpy as np;
+import numpy as np
 
-arr = np.array([1,2,3,4,5,6,7,8,9])
+arr = np.array([12, 5, 8, 1, 19, 3])
+k = 3
 
-newArray = arr.reshape(3,3)
+smallest = np.sort(arr)[:k]
 
-print("Original Array: ", arr)
-print("Reshaped Array: \n", newArray)
+print("K-smallest values:", smallest)
